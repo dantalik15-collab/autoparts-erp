@@ -14,7 +14,7 @@
 
 ![Клиенты](screenshots/clients.png)
 
-![Дашборд](screenshots/dashboard.png)
+![Дашборд](screenshots/dashbord.png)
 
 ## Стек технологий
 

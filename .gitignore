@@ -1,0 +1,25 @@
+# Зависимости
+node_modules/
+
+# Переменные окружения
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+npm-debug.log*
+
+# Сборка клиента
+client/dist/
+
+# Временные файлы
+*.tmp
